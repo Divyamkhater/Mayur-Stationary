@@ -12,10 +12,12 @@ const Hero: React.FC = () => {
               <span className="flex h-2 w-2 rounded-full bg-blue-600 mr-2 animate-pulse"></span>
               Serving Indiranagar Since 1995
             </div>
-            <h1 className="text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl">
-              <span className="block text-blue-900">Premium Stationery</span>
-              <span className="block text-orange-500">for Indiranagar</span>
+            <h1 className="text-4xl tracking-tight font-extrabold text-blue-900 sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl mb-2">
+              Mayur Stationery
             </h1>
+            <p className="text-2xl font-bold text-orange-500 sm:text-3xl md:text-4xl mb-6">
+              Premium Stationery for Indiranagar
+            </p>
             <p className="mt-6 text-lg text-gray-500 sm:text-xl">
               School supplies, art materials, and office essentials delivered right to your door. Quality you can trust, prices you'll love.
             </p>
@@ -38,7 +40,7 @@ const Hero: React.FC = () => {
                 </a>
               </div>
             </div>
-            
+
             <div className="mt-10 grid grid-cols-2 gap-4">
               <div className="flex items-center text-gray-600">
                 <CheckCircle2 className="text-green-500 mr-2" size={20} />
@@ -58,7 +60,7 @@ const Hero: React.FC = () => {
               </div>
             </div>
           </div>
-          
+
           <div className="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center">
             <div className="relative mx-auto w-full rounded-2xl shadow-2xl overflow-hidden transform lg:rotate-2 hover:rotate-0 transition-transform duration-500">
               <img
