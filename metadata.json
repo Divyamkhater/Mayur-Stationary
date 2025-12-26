@@ -1,0 +1,7 @@
+{
+  "name": "Mayur Stationery Indiranagar",
+  "description": "Premium school supplies, art materials, and office essentials website for Mayur Stationery in Indiranagar, Bangalore.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
